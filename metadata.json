@@ -1,0 +1,6 @@
+{
+  "name": "PulseDSP",
+  "description": "Aplikasi pemrosesan audio DSP real-time low-latency dengan Input Gain, 15-Band EQ, Compressor, Pan, Fader Volume, Mute/Solo, dan Peak Level Meter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

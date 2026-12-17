@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">PulseDSP</string>
+    <string name="dsp_subtitle">LOW-LATENCY 32-BIT FLOAT ENGINE</string>
+    <string name="engine_start">Start DSP</string>
+    <string name="engine_stop">Stop DSP</string>
+    <string name="bypass_all">BYPASS</string>
+    <string name="source_generator">Signal Gen</string>
+    <string name="source_mic">Mic Live</string>
+    <string name="source_file">Audio File</string>
+    <string name="tab_strip">Channel Strip</string>
+    <string name="tab_eq">15-Band EQ</string>
+    <string name="tab_comp">Compressor</string>
+    <string name="input_gain_label">INPUT GAIN</string>
+    <string name="pan_label">STEREO PAN</string>
+    <string name="fader_label">OUTPUT FADER</string>
+    <string name="mute_label">MUTE</string>
+    <string name="solo_label">SOLO</string>
+    <string name="peak_meter_label">PEAK METER</string>
+    <string name="eq_title">15-BAND GRAPHIC EQ</string>
+    <string name="eq_flat">Flat</string>
+    <string name="comp_title">DYNAMICS COMPRESSOR</string>
+    <string name="comp_threshold">THRESHOLD</string>
+    <string name="comp_ratio">RATIO</string>
+    <string name="comp_attack">ATTACK</string>
+    <string name="comp_release">RELEASE</string>
+    <string name="comp_makeup">MAKE-UP</string>
+    <string name="comp_gr">GAIN REDUCTION</string>
+    <string name="mic_permission_needed">Izin mikrofon diperlukan untuk mode Mic Live.</string>
+    <string name="mic_headphone_tip">Gunakan headphone pada mode Mic Live untuk mencegah feedback akustik.</string>
+    <string name="pick_audio_file">Pilih File Audio</string>
+    <string name="clip_reset_hint">Ketuk meter untuk reset CLIP</string>
+</resources>
